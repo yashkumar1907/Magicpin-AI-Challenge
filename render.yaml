@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: magicpin-vera-bot
+    name: magicpin-ai-challenge-api
     runtime: python
     plan: free
     buildCommand: pip install -r requirements.txt
